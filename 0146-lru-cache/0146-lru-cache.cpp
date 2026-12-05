@@ -16,7 +16,6 @@ class DoubleLL{
 class LRUCache {
 public:
     int capacity;
-    int size = 0;
     DoubleLL* head = nullptr;
     DoubleLL* tail = nullptr;
 
@@ -42,7 +41,7 @@ public:
             if(current == tail){
                 tail = current->prev;
             }
-            delete current;
+            //delete current;
             mp[key] = l;
             return val;
         }
@@ -50,7 +49,7 @@ public:
     }
     
     void put(int key, int value) {
-        size++;
+        
         if(mp.find(key) == mp.end()){
             DoubleLL* l = new DoubleLL(key , value);
             if(head == nullptr){
