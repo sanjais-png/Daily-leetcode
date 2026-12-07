@@ -11,27 +11,23 @@
  */
 class Solution {
 public:
-
+    bool ans = true;
     int rec(TreeNode* root){
         if(root == nullptr){
             return 0;
         }
+
         int left = rec(root->left);
-        if(left == -1){
-            return -1;
-        }
-
         int right = rec(root->right);
-        if(right == -1){
-            return -1;
+
+        if(abs(left - right) > 1){
+            ans = false;
         }
-
-        if(abs(left - right) > 1){return -1;}
-
-        return 1 + max(left , right);
+        return max(left , right) + 1;
     }
 
     bool isBalanced(TreeNode* root) {
-        return rec(root) != -1;
+        int a = rec(root);
+        return ans;
     }
 };
