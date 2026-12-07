@@ -60,6 +60,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1611-making-file-names-unique](https://github.com/sanjais-png/Daily-leetcode/tree/master/1611-making-file-names-unique) |
 | [1737-maximum-nesting-depth-of-the-parentheses](https://github.com/sanjais-png/Daily-leetcode/tree/master/1737-maximum-nesting-depth-of-the-parentheses) |
 | [1970-sorting-the-sentence](https://github.com/sanjais-png/Daily-leetcode/tree/master/1970-sorting-the-sentence) |
+| [2191-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/sanjais-png/Daily-leetcode/tree/master/2191-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [3150-shortest-and-lexicographically-smallest-beautiful-string](https://github.com/sanjais-png/Daily-leetcode/tree/master/3150-shortest-and-lexicographically-smallest-beautiful-string) |
 | [3811-reverse-degree-of-a-string](https://github.com/sanjais-png/Daily-leetcode/tree/master/3811-reverse-degree-of-a-string) |
 | [3860-resulting-string-after-adjacent-removals](https://github.com/sanjais-png/Daily-leetcode/tree/master/3860-resulting-string-after-adjacent-removals) |
@@ -96,6 +97,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0198-house-robber](https://github.com/sanjais-png/Daily-leetcode/tree/master/0198-house-robber) |
 | [0647-palindromic-substrings](https://github.com/sanjais-png/Daily-leetcode/tree/master/0647-palindromic-substrings) |
 | [1250-longest-common-subsequence](https://github.com/sanjais-png/Daily-leetcode/tree/master/1250-longest-common-subsequence) |
+| [2191-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/sanjais-png/Daily-leetcode/tree/master/2191-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 ## Manacher
 |  |
 | ------- |
@@ -325,6 +327,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0957-minimum-add-to-make-parentheses-valid](https://github.com/sanjais-png/Daily-leetcode/tree/master/0957-minimum-add-to-make-parentheses-valid) |
+| [2191-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/sanjais-png/Daily-leetcode/tree/master/2191-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2212-removing-minimum-and-maximum-from-array](https://github.com/sanjais-png/Daily-leetcode/tree/master/2212-removing-minimum-and-maximum-from-array) |
 ## Backtracking
 |  |
