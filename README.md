@@ -90,6 +90,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/sanjais-png/Daily-leetcode/tree/master/0005-longest-palindromic-substring) |
 | [0062-unique-paths](https://github.com/sanjais-png/Daily-leetcode/tree/master/0062-unique-paths) |
+| [0064-minimum-path-sum](https://github.com/sanjais-png/Daily-leetcode/tree/master/0064-minimum-path-sum) |
 | [0070-climbing-stairs](https://github.com/sanjais-png/Daily-leetcode/tree/master/0070-climbing-stairs) |
 | [0072-edit-distance](https://github.com/sanjais-png/Daily-leetcode/tree/master/0072-edit-distance) |
 | [0115-distinct-subsequences](https://github.com/sanjais-png/Daily-leetcode/tree/master/0115-distinct-subsequences) |
@@ -197,6 +198,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0033-search-in-rotated-sorted-array](https://github.com/sanjais-png/Daily-leetcode/tree/master/0033-search-in-rotated-sorted-array) |
 | [0035-search-insert-position](https://github.com/sanjais-png/Daily-leetcode/tree/master/0035-search-insert-position) |
 | [0039-combination-sum](https://github.com/sanjais-png/Daily-leetcode/tree/master/0039-combination-sum) |
+| [0064-minimum-path-sum](https://github.com/sanjais-png/Daily-leetcode/tree/master/0064-minimum-path-sum) |
 | [0073-set-matrix-zeroes](https://github.com/sanjais-png/Daily-leetcode/tree/master/0073-set-matrix-zeroes) |
 | [0074-search-a-2d-matrix](https://github.com/sanjais-png/Daily-leetcode/tree/master/0074-search-a-2d-matrix) |
 | [0078-subsets](https://github.com/sanjais-png/Daily-leetcode/tree/master/0078-subsets) |
@@ -269,6 +271,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0064-minimum-path-sum](https://github.com/sanjais-png/Daily-leetcode/tree/master/0064-minimum-path-sum) |
 | [0073-set-matrix-zeroes](https://github.com/sanjais-png/Daily-leetcode/tree/master/0073-set-matrix-zeroes) |
 | [0074-search-a-2d-matrix](https://github.com/sanjais-png/Daily-leetcode/tree/master/0074-search-a-2d-matrix) |
 | [0200-number-of-islands](https://github.com/sanjais-png/Daily-leetcode/tree/master/0200-number-of-islands) |
