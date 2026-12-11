@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0070-climbing-stairs](https://github.com/sanjais-png/Daily-leetcode/tree/master/0070-climbing-stairs) |
 | [0089-gray-code](https://github.com/sanjais-png/Daily-leetcode/tree/master/0089-gray-code) |
 | [0866-rectangle-overlap](https://github.com/sanjais-png/Daily-leetcode/tree/master/0866-rectangle-overlap) |
+| [1426-find-n-unique-integers-sum-up-to-zero](https://github.com/sanjais-png/Daily-leetcode/tree/master/1426-find-n-unique-integers-sum-up-to-zero) |
 | [4245-count-commas-in-range](https://github.com/sanjais-png/Daily-leetcode/tree/master/4245-count-commas-in-range) |
 | [4248-count-commas-in-range-ii](https://github.com/sanjais-png/Daily-leetcode/tree/master/4248-count-commas-in-range-ii) |
 | [4256-construct-uniform-parity-array-i](https://github.com/sanjais-png/Daily-leetcode/tree/master/4256-construct-uniform-parity-array-i) |
@@ -223,6 +224,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1056-capacity-to-ship-packages-within-d-days](https://github.com/sanjais-png/Daily-leetcode/tree/master/1056-capacity-to-ship-packages-within-d-days) |
 | [1073-number-of-enclaves](https://github.com/sanjais-png/Daily-leetcode/tree/master/1073-number-of-enclaves) |
 | [1217-relative-sort-array](https://github.com/sanjais-png/Daily-leetcode/tree/master/1217-relative-sort-array) |
+| [1426-find-n-unique-integers-sum-up-to-zero](https://github.com/sanjais-png/Daily-leetcode/tree/master/1426-find-n-unique-integers-sum-up-to-zero) |
 | [1459-apply-discount-every-n-orders](https://github.com/sanjais-png/Daily-leetcode/tree/master/1459-apply-discount-every-n-orders) |
 | [1476-count-negative-numbers-in-a-sorted-matrix](https://github.com/sanjais-png/Daily-leetcode/tree/master/1476-count-negative-numbers-in-a-sorted-matrix) |
 | [1611-making-file-names-unique](https://github.com/sanjais-png/Daily-leetcode/tree/master/1611-making-file-names-unique) |
