@@ -70,6 +70,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3860-resulting-string-after-adjacent-removals](https://github.com/sanjais-png/Daily-leetcode/tree/master/3860-resulting-string-after-adjacent-removals) |
 | [4087-maximum-substrings-with-distinct-start](https://github.com/sanjais-png/Daily-leetcode/tree/master/4087-maximum-substrings-with-distinct-start) |
 | [4264-first-matching-character-from-both-ends](https://github.com/sanjais-png/Daily-leetcode/tree/master/4264-first-matching-character-from-both-ends) |
+| [4346-subsequence-after-one-replacement](https://github.com/sanjais-png/Daily-leetcode/tree/master/4346-subsequence-after-one-replacement) |
 ## Sliding Window
 |  |
 | ------- |
@@ -87,6 +88,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0647-palindromic-substrings](https://github.com/sanjais-png/Daily-leetcode/tree/master/0647-palindromic-substrings) |
 | [2265-partition-array-according-to-given-pivot](https://github.com/sanjais-png/Daily-leetcode/tree/master/2265-partition-array-according-to-given-pivot) |
 | [4264-first-matching-character-from-both-ends](https://github.com/sanjais-png/Daily-leetcode/tree/master/4264-first-matching-character-from-both-ends) |
+| [4346-subsequence-after-one-replacement](https://github.com/sanjais-png/Daily-leetcode/tree/master/4346-subsequence-after-one-replacement) |
 ## Dynamic Programming
 |  |
 | ------- |
