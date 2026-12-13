@@ -64,6 +64,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1250-longest-common-subsequence](https://github.com/sanjais-png/Daily-leetcode/tree/master/1250-longest-common-subsequence) |
 | [1611-making-file-names-unique](https://github.com/sanjais-png/Daily-leetcode/tree/master/1611-making-file-names-unique) |
 | [1737-maximum-nesting-depth-of-the-parentheses](https://github.com/sanjais-png/Daily-leetcode/tree/master/1737-maximum-nesting-depth-of-the-parentheses) |
+| [1954-replace-all-digits-with-characters](https://github.com/sanjais-png/Daily-leetcode/tree/master/1954-replace-all-digits-with-characters) |
 | [1970-sorting-the-sentence](https://github.com/sanjais-png/Daily-leetcode/tree/master/1970-sorting-the-sentence) |
 | [2191-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/sanjais-png/Daily-leetcode/tree/master/2191-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2393-match-substring-after-replacement](https://github.com/sanjais-png/Daily-leetcode/tree/master/2393-match-substring-after-replacement) |
