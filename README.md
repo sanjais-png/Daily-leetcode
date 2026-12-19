@@ -66,6 +66,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1737-maximum-nesting-depth-of-the-parentheses](https://github.com/sanjais-png/Daily-leetcode/tree/master/1737-maximum-nesting-depth-of-the-parentheses) |
 | [1954-replace-all-digits-with-characters](https://github.com/sanjais-png/Daily-leetcode/tree/master/1954-replace-all-digits-with-characters) |
 | [1970-sorting-the-sentence](https://github.com/sanjais-png/Daily-leetcode/tree/master/1970-sorting-the-sentence) |
+| [2093-check-if-string-is-a-prefix-of-array](https://github.com/sanjais-png/Daily-leetcode/tree/master/2093-check-if-string-is-a-prefix-of-array) |
 | [2191-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/sanjais-png/Daily-leetcode/tree/master/2191-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2393-match-substring-after-replacement](https://github.com/sanjais-png/Daily-leetcode/tree/master/2393-match-substring-after-replacement) |
 | [3150-shortest-and-lexicographically-smallest-beautiful-string](https://github.com/sanjais-png/Daily-leetcode/tree/master/3150-shortest-and-lexicographically-smallest-beautiful-string) |
@@ -89,6 +90,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/sanjais-png/Daily-leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0295-find-median-from-data-stream](https://github.com/sanjais-png/Daily-leetcode/tree/master/0295-find-median-from-data-stream) |
 | [0647-palindromic-substrings](https://github.com/sanjais-png/Daily-leetcode/tree/master/0647-palindromic-substrings) |
+| [2093-check-if-string-is-a-prefix-of-array](https://github.com/sanjais-png/Daily-leetcode/tree/master/2093-check-if-string-is-a-prefix-of-array) |
 | [2265-partition-array-according-to-given-pivot](https://github.com/sanjais-png/Daily-leetcode/tree/master/2265-partition-array-according-to-given-pivot) |
 | [4264-first-matching-character-from-both-ends](https://github.com/sanjais-png/Daily-leetcode/tree/master/4264-first-matching-character-from-both-ends) |
 | [4346-subsequence-after-one-replacement](https://github.com/sanjais-png/Daily-leetcode/tree/master/4346-subsequence-after-one-replacement) |
@@ -231,6 +233,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1476-count-negative-numbers-in-a-sorted-matrix](https://github.com/sanjais-png/Daily-leetcode/tree/master/1476-count-negative-numbers-in-a-sorted-matrix) |
 | [1611-making-file-names-unique](https://github.com/sanjais-png/Daily-leetcode/tree/master/1611-making-file-names-unique) |
 | [2005-check-if-all-the-integers-in-a-range-are-covered](https://github.com/sanjais-png/Daily-leetcode/tree/master/2005-check-if-all-the-integers-in-a-range-are-covered) |
+| [2093-check-if-string-is-a-prefix-of-array](https://github.com/sanjais-png/Daily-leetcode/tree/master/2093-check-if-string-is-a-prefix-of-array) |
 | [2210-find-target-indices-after-sorting-array](https://github.com/sanjais-png/Daily-leetcode/tree/master/2210-find-target-indices-after-sorting-array) |
 | [2212-removing-minimum-and-maximum-from-array](https://github.com/sanjais-png/Daily-leetcode/tree/master/2212-removing-minimum-and-maximum-from-array) |
 | [2265-partition-array-according-to-given-pivot](https://github.com/sanjais-png/Daily-leetcode/tree/master/2265-partition-array-according-to-given-pivot) |
