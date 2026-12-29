@@ -23,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [4248-count-commas-in-range-ii](https://github.com/sanjais-png/Daily-leetcode/tree/master/4248-count-commas-in-range-ii) |
 | [4256-construct-uniform-parity-array-i](https://github.com/sanjais-png/Daily-leetcode/tree/master/4256-construct-uniform-parity-array-i) |
 | [4258-construct-uniform-parity-array-ii](https://github.com/sanjais-png/Daily-leetcode/tree/master/4258-construct-uniform-parity-array-ii) |
+| [4275-traffic-signal-color](https://github.com/sanjais-png/Daily-leetcode/tree/master/4275-traffic-signal-color) |
 ## Recursion
 |  |
 | ------- |
@@ -76,6 +77,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3871-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/sanjais-png/Daily-leetcode/tree/master/3871-minimum-deletions-for-at-most-k-distinct-characters) |
 | [4087-maximum-substrings-with-distinct-start](https://github.com/sanjais-png/Daily-leetcode/tree/master/4087-maximum-substrings-with-distinct-start) |
 | [4264-first-matching-character-from-both-ends](https://github.com/sanjais-png/Daily-leetcode/tree/master/4264-first-matching-character-from-both-ends) |
+| [4275-traffic-signal-color](https://github.com/sanjais-png/Daily-leetcode/tree/master/4275-traffic-signal-color) |
 | [4346-subsequence-after-one-replacement](https://github.com/sanjais-png/Daily-leetcode/tree/master/4346-subsequence-after-one-replacement) |
 ## Sliding Window
 |  |
@@ -338,6 +340,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3347-distribute-elements-into-two-arrays-i](https://github.com/sanjais-png/Daily-leetcode/tree/master/3347-distribute-elements-into-two-arrays-i) |
 | [3811-reverse-degree-of-a-string](https://github.com/sanjais-png/Daily-leetcode/tree/master/3811-reverse-degree-of-a-string) |
 | [3860-resulting-string-after-adjacent-removals](https://github.com/sanjais-png/Daily-leetcode/tree/master/3860-resulting-string-after-adjacent-removals) |
+| [4275-traffic-signal-color](https://github.com/sanjais-png/Daily-leetcode/tree/master/4275-traffic-signal-color) |
 ## Union-Find
 |  |
 | ------- |
