@@ -264,6 +264,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [4258-construct-uniform-parity-array-ii](https://github.com/sanjais-png/Daily-leetcode/tree/master/4258-construct-uniform-parity-array-ii) |
 | [4284-smallest-stable-index-i](https://github.com/sanjais-png/Daily-leetcode/tree/master/4284-smallest-stable-index-i) |
 | [4285-smallest-stable-index-ii](https://github.com/sanjais-png/Daily-leetcode/tree/master/4285-smallest-stable-index-ii) |
+| [4330-minimum-lights-to-illuminate-a-road](https://github.com/sanjais-png/Daily-leetcode/tree/master/4330-minimum-lights-to-illuminate-a-road) |
 ## Binary Search
 |  |
 | ------- |
@@ -335,6 +336,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2342-minimum-average-difference](https://github.com/sanjais-png/Daily-leetcode/tree/master/2342-minimum-average-difference) |
 | [4284-smallest-stable-index-i](https://github.com/sanjais-png/Daily-leetcode/tree/master/4284-smallest-stable-index-i) |
 | [4285-smallest-stable-index-ii](https://github.com/sanjais-png/Daily-leetcode/tree/master/4285-smallest-stable-index-ii) |
+| [4330-minimum-lights-to-illuminate-a-road](https://github.com/sanjais-png/Daily-leetcode/tree/master/4330-minimum-lights-to-illuminate-a-road) |
 ## Simulation
 |  |
 | ------- |
